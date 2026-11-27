@@ -1,0 +1,31 @@
+
+# Environment secrets
+.env.example
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+dev-dist/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+# Private runtime data
+data/*.sqlite
+data/*.db
+data/uploads/
+
+# Private runtime data
+data/*.sqlite
+data/*.sqlite-*
+data/*.db
+data/*.db-*
+data/uploads/

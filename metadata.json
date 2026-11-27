@@ -1,0 +1,6 @@
+{
+  "name": "Nagar Pulse X",
+  "description": "An Explainable AI-Powered Urban Infrastructure Cascade Intelligence and Preventive Intervention System for Indian Cities.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
