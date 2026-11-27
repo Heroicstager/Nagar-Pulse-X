@@ -146,3 +146,5 @@ Production requires `SESSION_SECRET` (at least 32 characters). First-run adminis
 ## License and attribution
 
 Review the licences and attribution requirements of all third-party services and map data before public deployment. OpenStreetMap data is subject to ODbL; third-party API availability and terms can change.
+
+https://nagar-pulse-x.onrender.com/
